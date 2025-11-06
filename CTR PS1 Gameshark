@@ -1,0 +1,73 @@
+Character Select for Player 1:
+
+PAL
+80087100 00XX
+NTSC
+80086E84 00XX
+
+Character Select for Player 2:
+
+PAL
+80087102 00XX
+NTSC
+80086E86 00XX
+
+Character Select for Player 3:
+
+PAL
+80087104 00XX
+NTSC
+80086E88 00XX
+
+Character Select for Player 4:
+
+PAL
+80087106 00XX
+NTSC
+80086E8A 00XX
+
+Character Select for Player 5:
+
+PAL
+80087108 00XX
+NTSC
+80086E8C 00XX
+
+Character Select for Player 6:
+
+PAL
+8008710A 00XX
+NTSC
+80086E8E 00XX
+
+Character Select for Player 7:
+
+PAL
+8008710C 00XX
+NTSC
+80086E90 00XX
+
+Character Select for Player 8:
+
+PAL
+8008710E 00XX
+NTSC
+80086E92 00XX
+
+Values: 
+00 Crash Bandicoot
+01 Dr. Neo Cortex
+02 Tiny Tiger
+03 Coco Bandicoot
+04 N. Gin
+05 Dingodile
+06 Polar
+07 Pura
+08 Pinstipe
+09 Papu Papu
+0A Ripper Roo
+0B Komodo Joe
+0C Dr. N. Tropy
+0D Penta Penguin
+0E Fake Crash
+0F Nitros Oxide
